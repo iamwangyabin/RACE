@@ -1,0 +1,45 @@
+# Supervised ProGAN initialization and GenStream evaluation.
+backbone: vit_base_patch16_224
+pretrained: true
+base_stage_epochs: 2
+batchsize: 16
+lr: 0.001
+use_amp: true
+stage_blurry_n: 50
+stage_blurry_m: 20
+eval_interval: 20000
+
+# Low-rank experts on four ViT layers and their compressed features.
+race_rank: 16
+race_online_rank: 4
+race_replay_dim: 1536
+race_feature_block_dim: 768
+race_alpha_init: 0.2
+race_inner_steps: 5
+race_weight_decay: 0.0001
+race_max_residual_experts: 4096
+
+# Class-conditional shift detection and candidate backfill.
+race_change_window: 512
+race_change_ewma_beta: 0.9
+race_change_false_alarm_rate: 0.05
+race_change_persistence: 3
+race_change_warmup_samples: 512
+race_change_cooldown_samples: 1024
+race_change_min_class_count: 16
+race_change_min_valid_classes: 2
+race_change_backfill_size: 128
+race_change_calibration_max_samples: 20000
+race_change_calibration_min_scores: 10
+
+# Gaussian routing and per-expert decision thresholds.
+race_route_variance_floor: 0.0001
+race_route_min_count: 2
+race_route_rebuild_max_samples: 20000
+race_calibration_score_drift_threshold: 0.2
+race_calibration_drift_ema_beta: 0.9
+race_calibration_score_window: 5000
+
+# Class-balanced replay from a persistent FIFO buffer.
+race_replay_window: 8192
+race_replay_batch_size: 128

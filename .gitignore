@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+runs/
+data/
+checkpoints/
+weights/
+third_party/
+*.pt
+*.pth
+*.ckpt

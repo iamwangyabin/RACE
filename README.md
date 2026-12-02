@@ -2,6 +2,10 @@
 
 <h1 align="center">Online Continual AI-Generated Image Detection<br>via Residual Expert Adaptation</h1>
 <p align="center"><strong>AAAI 2027</strong></p>
+<p align="center">
+  <a href="https://huggingface.co/datasets/nebula/GenStream">GenStream Dataset</a> ·
+  <a href="https://huggingface.co/nebula/RACE">RACE Checkpoints</a>
+</p>
 
 Official implementation of **RACE** (Residual Adaptive Continual Experts) and the **GenStream** benchmark.
 GenStream presents real and generated images in a single pass, with overlapping sources and hidden task boundaries. Starting from a detector trained on ProGAN, RACE adds a low-rank residual expert when a feature shift persists. At inference, it selects an expert by matching the image to stored feature signatures.

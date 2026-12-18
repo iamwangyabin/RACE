@@ -3,6 +3,7 @@
 <h1 align="center">Online Continual AI-Generated Image Detection<br>via Residual Expert Adaptation</h1>
 <p align="center"><strong>AAAI 2027</strong></p>
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.23897">arXiv</a> ·
   <a href="https://huggingface.co/datasets/nebula/GenStream">GenStream Dataset</a> ·
   <a href="https://huggingface.co/nebula/RACE">RACE Checkpoints</a>
 </p>

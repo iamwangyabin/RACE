@@ -300,3 +300,9 @@ tasks:
     filter:
       include:
         task_id: 81
+  - id: qwen_image_2
+    name: "Qwen-Image 2"
+    numeric_id: 90
+    filter:
+      include:
+        task_id: 90
